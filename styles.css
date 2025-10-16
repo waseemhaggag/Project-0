@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+input[type="text"] {
+  width: 300px;
+  padding: 8px;
+}
+
+input[type="submit"] {
+  padding: 8px 16px;
+  margin-left: 10px;
+}
+
+.links {
+  margin-top: 30px;
+}
+
+a {
+  text-decoration: none;
+  color: blue;
+}
